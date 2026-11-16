@@ -25,7 +25,8 @@ window.LINKS_DATA = [
     "company": "J-Expert",
     "logo": "https://app.exata.site/assets/logo/j_expert.png",
     "links": [
-      { "title": "Dashboard Data Kandidat",             "url": "https://form.jexpertrecruitment.com/" },
+      { "title": "Dashboard Data Kandidat V1",             "url": "https://www.jexpertrecruitment.com/login" },
+      { "title": "Dashboard Data Kandidat V2",             "url": "https://form.jexpertrecruitment.com/" },
       { "title": "CBT",             "url": "https://cbt.jexpertrecruitment.com/" }
     ]
   },
