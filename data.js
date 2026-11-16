@@ -35,7 +35,8 @@ window.LINKS_DATA = [
     "links": [
       { "title": "Prompt Image - Generator",             "url": "https://marketingexata.github.io/promptgen/" },
       { "title": "Prompt Video - Generator",             "url": "https://marketingexata.github.io/promptvideo/" },
-      { "title": "Kaizen",             "url": "https://marketingexata.github.io/kaizen/kaizen.html" }
+      { "title": "Kaizen",             "url": "https://marketingexata.github.io/kaizen/kaizen.html" },
+      { "title": "Konten",             "url": "https://marketingexata.github.io/konten/" }
     ]
   }
 ]
