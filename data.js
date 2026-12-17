@@ -44,7 +44,7 @@ window.LINKS_DATA = [
     "company": "Exata Group",
     "logo": null,
     "links": [
-      { "title": "BKK - Exata Group",             "url": "https://bkk.exata-indonesia.id/login" }
+      { "title": "BKK - Exata Group ",             "url": "https://bkk.exata-indonesia.id/login" }
     ]
   }
 ]
