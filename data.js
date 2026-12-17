@@ -21,15 +21,15 @@ window.LINKS_DATA = [
       { "title": "JP Smart - Dashboard",             "url": "https://dashboard.japanindotravel.id/" }
     ]
   },
-  {
-    "company": "J-Expert",
-    "logo": "https://app.exata.site/assets/logo/j_expert.png",
-    "links": [
-      { "title": "Dashboard Data Kandidat V1",             "url": "https://www.jexpertrecruitment.com/login" },
-      { "title": "Dashboard Data Kandidat V2",             "url": "https://form.jexpertrecruitment.com/" },
-      { "title": "CBT",             "url": "https://cbt.jexpertrecruitment.com/" }
-    ]
-  },
+//   {
+//     "company": "J-Expert",
+//     "logo": "https://app.exata.site/assets/logo/j_expert.png",
+//     "links": [
+//       { "title": "Dashboard Data Kandidat V1",             "url": "https://www.jexpertrecruitment.com/login" },
+//       { "title": "Dashboard Data Kandidat V2",             "url": "https://form.jexpertrecruitment.com/" },
+//       { "title": "CBT",             "url": "https://cbt.jexpertrecruitment.com/" }
+//     ]
+//   },
   {
     "company": "Marketing Content",
     "logo": null,
@@ -44,7 +44,7 @@ window.LINKS_DATA = [
     "company": "Exata Group",
     "logo": null,
     "links": [
-      { "title": "BKK - Exata Group ",             "url": "https://bkk.exata-indonesia.id/login" }
+      { "title": "BKK - Exata Group",             "url": "https://bkk.exata-indonesia.id/login" }
     ]
   }
 ]
