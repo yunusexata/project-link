@@ -39,6 +39,13 @@ window.LINKS_DATA = [
       { "title": "Kaizen",             "url": "https://marketingexata.github.io/kaizen/kaizen.html" },
       { "title": "Konten",             "url": "https://marketingexata.github.io/konten/" }
     ]
+  },
+  {
+    "company": "Exata Group",
+    "logo": null,
+    "links": [
+      { "title": "BKK - Exata Group",             "url": "https://bkk.exata-indonesia.id/login" }
+    ]
   }
 ]
 
